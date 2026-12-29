@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SignalFX</string>
+    <string name="waiting_title">Aguardando o Primeiro Sinal…</string>
+    <string name="waiting_message">Não se preocupe, está tudo funcionando corretamente. Quando o primeiro sinal chegar, iremos notificá-lo com som e vibração.</string>
+    <string name="signal_details_format">Entrada: %1$s | TP: %2$s | SL: %3$s</string>
+    <string name="signal_result_format">%1$s: %2$s pips</string>
+    <string name="copy_signal">Copiar Sinal</string>
+    <string name="signal_copied">Sinal copiado!</string>
+    <string name="entry">Entrada</string>
+    <string name="take_profit">Take Profit</string>
+    <string name="stop_loss">Stop Loss</string>
+    <string name="signal_copy_format">🚨 SINAL %1$s %2$s\n📥 Entrada: %3$s\n🎯 TP: %4$s\n🛑 SL: %5$s</string>
+    <string name="signal_title_format">%1$s · %2$s</string>
+    <string name="entry_label">Entrada: </string>
+    <string name="tp_label">Take Profit: </string>
+    <string name="sl_label">Stop Loss: </string>
+    <string name="action_clear">Limpar Tudo</string>
+    <string name="action_share">Compartilhar App</string>
+    <string name="action_partners">Parceiros</string>
+    <string name="action_lucky">Receber Sinais Premium</string>
+    <string name="action_rate">Avaliar App</string>
+    <string name="action_language">Idioma</string>
+    <string name="share_app_text">Confira este app!\n%1$s</string>
+    <string name="share_app_title">Compartilhar App Via</string>
+    <string name="dialog_select_language">Selecionar Idioma</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="language_english">English</string>
+    <string name="language_portuguese">Português</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_hindi">हिंदी</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="premium_unlocked_message">Sucesso! Você agora receberá sinais premium junto com nossos sinais padrão.</string>
+    <string name="desc_searching_signals">Buscando novos sinais de trading</string>
+    <string name="premium_unlocking_status">Desbloqueando Sinais Premium (%1$d/%2$d)...</string>
+    <string name="premium_unlocking_description">Por favor, assista a %1$d anúncios para receber sinais premium diretamente no seu aplicativo.</string>
+    <string name="premium_signal_title">Sinal Premium</string>
+
+    <!-- Real-time Prices -->
+    <string name="price_buy">COMPRA</string>
+    <string name="price_sell">VENDA</string>
+    <string name="price_high">Máxima: %1$s</string>
+    <string name="price_low">Mínima: %1$s</string>
+    <string name="price_usd_name">Dólar / Real Brasileiro</string>
+    <string name="price_xau_name">Ouro / Dólar Americano</string>
+    <string name="price_btc_name">Bitcoin / Dólar Americano</string>
+
+    <!-- Rate Dialog -->
+    <string name="rate_dialog_title">Gostando do SignalFX?</string>
+    <string name="rate_dialog_message">Se você gosta do nosso app, por favor, avalie com 5 estrelas na Play Store. Isso nos ajuda muito!</string>
+    <string name="rate_dialog_ok">Avaliar 5 Estrelas</string>
+    <string name="rate_dialog_later">Depois</string>
+    <string name="rate_dialog_never">Não, obrigado</string>
+</resources>

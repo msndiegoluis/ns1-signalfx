@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Fundo preto arredondado -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M10,0 L38,0 Q48,0 48,10 L48,38 Q48,48 38,48 L10,48 Q0,48 0,38 L0,10 Q0,0 10,0 Z" />
+
+    <!-- Linha verde ascendente -->
+    <path
+        android:fillColor="#FF39E600"
+        android:pathData="M5,32 L14,24 L20,27 L29,15 L35,18 L43,7 L43,14 L36,24 L30,21 L21,33 L15,29 L7,36 Z" />
+
+    <!-- Letra F estilizada -->
+    <path
+        android:fillColor="#FFFFD900"
+        android:pathData="M10,15 L24,15 L22,19 L15,19 L14,23 L21,23 L19,27 L13,27 L10,35 L5,35 Z" />
+
+    <!-- Letra X estilizada -->
+    <path
+        android:fillColor="#FFFFD900"
+        android:pathData="M27,23 L32,23 L34,27 L38,23 L43,23 L36,30 L40,36 L35,36 L33,32 L28,36 L23,36 L31,29 Z" />
+
+</vector>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SignalFX</string>
+    <string name="waiting_title">Esperando la Primera Señal…</string>
+    <string name="waiting_message">No te preocupes, todo funciona correctamente. Cuando llegue la primera señal, te notificaremos con sonido y vibración.</string>
+    <string name="signal_details_format">Entrada: %1$s | TP: %2$s | SL: %3$s</string>
+    <string name="signal_result_format">%1$s: %2$s pips</string>
+    <string name="action_clear">Limpiar Todo</string>
+    <string name="action_share">Compartir App</string>
+    <string name="action_partners">Socios</string>
+    <string name="action_lucky">Voy a tener Suerte</string>
+    <string name="action_rate">Calificar App</string>
+    <string name="action_language">Idioma</string>
+    <string name="share_app_text">¡Echa un vistazo a esta app!\n%1$s</string>
+    <string name="share_app_title">Compartir App Vía</string>
+    <string name="dialog_select_language">Seleccionar Idioma</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="language_english">English</string>
+    <string name="language_portuguese">Português</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_hindi">हिंदी</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+
+    <!-- Real-time Prices -->
+    <string name="price_buy">COMPRA</string>
+    <string name="price_sell">VENTA</string>
+    <string name="price_high">Máxima: %1$s</string>
+    <string name="price_low">Mínima: %1$s</string>
+    <string name="price_usd_name">Dólar / Real Brasileño</string>
+    <string name="price_xau_name">Oro / Dólar Americano</string>
+    <string name="price_btc_name">Bitcoin / Dólar Americano</string>
+</resources>

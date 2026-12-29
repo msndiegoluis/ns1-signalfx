@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "218862287329",
+    "project_id": "signalfx-2aba8",
+    "storage_bucket": "signalfx-2aba8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218862287329:android:a567aab1f6557b8ea4faa0",
+        "android_client_info": {
+          "package_name": "com.ns1.signalfx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-XtlIg0OwRA9IbDypeUN1suu2AqxEieA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

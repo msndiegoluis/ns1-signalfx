@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TEMA SIGNALFX - PREMIUM MARINHO & DARK -->
+    <color name="signal_primary">#1A237E</color>        <!-- Azul Marinho Profundo -->
+    <color name="signal_primary_dark">#0D1440</color>   <!-- Status bar -->
+    <color name="signal_background">#F5F7FA</color>     <!-- Fundo Cinza Azulado claro -->
+    <color name="signal_card">#FFFFFF</color>           <!-- Card branco -->
+    <color name="signal_text">#1A237E</color>           <!-- Texto Marinho -->
+    <color name="signal_text_secondary">#4A4A4A</color> <!-- Texto de apoio (Mais escuro/Contraste) -->
+    <color name="signal_white">#FFFFFF</color>
+
+    <color name="signal_gain">#1B5E20</color>           <!-- GAIN (Restaurado) -->
+    <color name="signal_loss">#B71C1C</color>           <!-- LOSS (Restaurado) -->
+
+    <color name="buy_background">#E8F5E9</color>
+    <color name="buy_text">#2E7D32</color>
+    <color name="sell_background">#FFEBEE</color>
+    <color name="sell_text">#C62828</color>
+
+    <!-- Cores para os cards de mensagem -->
+    <color name="message_card">#F5F5F5</color>          <!-- Fundo do card de mensagem (cinza claro) -->
+    <color name="message_text">#37474F</color>          <!-- Texto para mensagens (cinza escuro) -->
+</resources>

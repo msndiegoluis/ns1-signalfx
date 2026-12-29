@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SignalFX</string>
+    <string name="waiting_title">पहले सिग्नल का इंतज़ार है…</string>
+    <string name="waiting_message">चिंता न करें, सब कुछ सही ढंग से काम कर रहा है। जब पहला सिग्नल आएगा, तो हम आपको ध्वनि और कंपन के साथ सूचित करेंगे।</string>
+    <string name="signal_details_format">प्रवेश: %1$s | टीपी: %2$s | एसएल: %3$s</string>
+    <string name="signal_result_format">%1$s: %2$s पिप्स</string>
+    <string name="action_clear">सब साफ़ करो</string>
+    <string name="action_share">ऐप साझा करें</string>
+    <string name="action_partners">पार्टनर्स</string>
+    <string name="action_lucky">मैं भाग्यशाली महसूस कर रहा हूँ</string>
+    <string name="action_rate">ऐप को रेट करें</string>
+    <string name="action_language">भाषा</string>
+    <string name="share_app_text">इस ऐप को देखें!\n%1$s</string>
+    <string name="share_app_title">ऐप साझा करें через</string>
+    <string name="dialog_select_language">भाषा चुनें</string>
+    <string name="dialog_cancel">रद्द करना</string>
+    <string name="language_english">English</string>
+    <string name="language_portuguese">Português</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_hindi">हिंदी</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+
+    <!-- Real-time Prices -->
+    <string name="price_buy">खरीदें</string>
+    <string name="price_sell">बेचें</string>
+    <string name="price_high">अधिकतम: %1$s</string>
+    <string name="price_low">न्यूनतम: %1$s</string>
+    <string name="price_usd_name">अमेरिकी डॉलर / ब्राज़ीलियाई रियाल</string>
+    <string name="price_xau_name">गोल्ड / अमेरिकी डॉलर</string>
+    <string name="price_btc_name">बिटकॉइन / अमेरिकी डॉलर</string>
+</resources>

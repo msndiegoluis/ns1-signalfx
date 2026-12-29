@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SignalFX</string>
+    <string name="waiting_title">Menunggu Sinyal Pertama…</string>
+    <string name="waiting_message">Jangan khawatir, semuanya berfungsi dengan benar. Ketika sinyal pertama tiba, kami akan memberitahu Anda dengan suara dan getaran.</string>
+    <string name="signal_details_format">Masuk: %1$s | TP: %2$s | SL: %3$s</string>
+    <string name="signal_result_format">%1$s: %2$s pips</string>
+    <string name="action_clear">Bersihkan Semua</string>
+    <string name="action_share">Bagikan Aplikasi</string>
+    <string name="action_partners">Mitra</string>
+    <string name="action_lucky">Saya Lagi Beruntung</string>
+    <string name="action_rate">Beri Nilai Aplikasi</string>
+    <string name="action_language">Bahasa</string>
+    <string name="share_app_text">Lihat aplikasi ini!\n%1$s</string>
+    <string name="share_app_title">Bagikan Aplikasi Melalui</string>
+    <string name="dialog_select_language">Pilih Bahasa</string>
+    <string name="dialog_cancel">Batal</string>
+    <string name="language_english">English</string>
+    <string name="language_portuguese">Português</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_hindi">हिंदी</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+
+    <!-- Real-time Prices -->
+    <string name="price_buy">BELI</string>
+    <string name="price_sell">JUAL</string>
+    <string name="price_high">Tertinggi: %1$s</string>
+    <string name="price_low">Terendah: %1$s</string>
+    <string name="price_usd_name">Dolar AS / Real Brasil</string>
+    <string name="price_xau_name">Emas / Dolar AS</string>
+    <string name="price_btc_name">Bitcoin / Dolar AS</string>
+</resources>
