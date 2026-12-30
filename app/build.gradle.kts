@@ -1,3 +1,5 @@
+import java.io.File as IoFile
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
@@ -8,6 +10,18 @@ plugins {
 android {
     namespace = "com.ns1.signalfx"
     compileSdk = 37
+
+    signingConfigs {
+        create("release") {
+            // Keystore NS1 de upload: chave RSA original + certificado de upload da Play (SHA1 81:E2:6B...)
+            storeFile = file(System.getProperty("user.home") + "/.ns1/ns1-upload.p12")
+            storePassword = System.getenv("NS1_KEYSTORE_PW")
+                ?: IoFile(System.getProperty("user.home"), ".ns1/keystore.pw").takeIf { it.exists() }?.readText()?.trim()
+            keyAlias = "ns1"
+            keyPassword = storePassword
+            storeType = "PKCS12"
+        }
+    }
 
     configurations.configureEach {
         exclude(group = "com.google.android.gms", module = "play-services-ads")
@@ -28,7 +42,7 @@ android {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName("release")
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
