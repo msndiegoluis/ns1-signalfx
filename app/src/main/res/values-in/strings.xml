@@ -29,4 +29,8 @@
     <string name="price_usd_name">Dolar AS / Real Brasil</string>
     <string name="price_xau_name">Emas / Dolar AS</string>
     <string name="price_btc_name">Bitcoin / Dolar AS</string>
+    <!-- Result badge -->
+    <string name="result_gain">UNTUNG</string>
+    <string name="result_loss">RUGI</string>
+    <string name="result_pips_format">%1$s %2$s pip</string>
 </resources>

@@ -29,4 +29,8 @@
     <string name="price_usd_name">अमेरिकी डॉलर / ब्राज़ीलियाई रियाल</string>
     <string name="price_xau_name">गोल्ड / अमेरिकी डॉलर</string>
     <string name="price_btc_name">बिटकॉइन / अमेरिकी डॉलर</string>
+    <!-- Result badge -->
+    <string name="result_gain">लाभ</string>
+    <string name="result_loss">हानि</string>
+    <string name="result_pips_format">%1$s %2$s पिप्स</string>
 </resources>

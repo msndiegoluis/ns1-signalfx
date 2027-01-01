@@ -32,8 +32,8 @@ android {
         applicationId = "com.ns1.signalfx"
         minSdk = 24
         targetSdk = 36
-        versionCode = 81
-        versionName = "3.5.0.81"
+        versionCode = 82
+        versionName = "3.5.0.82"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

@@ -51,4 +51,8 @@
     <string name="rate_dialog_ok">Avaliar 5 Estrelas</string>
     <string name="rate_dialog_later">Depois</string>
     <string name="rate_dialog_never">Não, obrigado</string>
+    <!-- Result badge -->
+    <string name="result_gain">LUCRO</string>
+    <string name="result_loss">PERDA</string>
+    <string name="result_pips_format">%1$s %2$s pips</string>
 </resources>

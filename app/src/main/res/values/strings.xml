@@ -7,6 +7,11 @@
     <string name="waiting_title">Waiting for the First Signal…</string>
     <string name="waiting_message">Don\'t worry, everything is working correctly. When your first signal arrives, we will notify you with sound and vibration.</string>
 
+    <!-- Result badge -->
+    <string name="result_gain">GAIN</string>
+    <string name="result_loss">LOSS</string>
+    <string name="result_pips_format">%1$s %2$s pips</string>
+
     <!-- Signal Item -->
     <string name="signal_details_format">Entry: %1$s | TP: %2$s | SL: %3$s</string>
     <string name="signal_result_format">%1$s: %2$s pips</string>

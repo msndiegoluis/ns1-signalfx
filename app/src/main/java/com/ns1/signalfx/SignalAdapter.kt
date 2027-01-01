@@ -171,8 +171,19 @@ class SignalAdapter : ListAdapter<Any, RecyclerView.ViewHolder>(AnyDiffCallback(
 
             if (signal.result != null) {
                 resultView.visibility = View.VISIBLE
-                resultView.text = signal.result
-                val resultColor = if (signal.result == "GAIN") {
+                val isGain = signal.result.equals("GAIN", ignoreCase = true)
+                // Texto simples: "GAIN +32.0 pips" / "LOSS -15.0 pips"
+                val pips = signal.profitPips?.toDoubleOrNull()
+                val resultText = if (pips != null && pips > 0) {
+                    val sign = if (isGain) "+" else "-"
+                    context.getString(R.string.result_pips_format,
+                        if (isGain) context.getString(R.string.result_gain) else context.getString(R.string.result_loss),
+                        String.format(Locale.getDefault(), "%s%.1f", sign, pips))
+                } else {
+                    if (isGain) context.getString(R.string.result_gain) else context.getString(R.string.result_loss)
+                }
+                resultView.text = resultText
+                val resultColor = if (isGain) {
                     ContextCompat.getColor(context, R.color.signal_gain)
                 } else {
                     ContextCompat.getColor(context, R.color.signal_loss)
